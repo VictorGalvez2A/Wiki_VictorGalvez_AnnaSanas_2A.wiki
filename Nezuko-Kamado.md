@@ -12,4 +12,4 @@
 
 ***
 
-Nezuko Kamado es la hermana menor de Tanjiro. Ella fue transformada en Demonio por Muzan Kibutsuji acompañando a Tanjiro en su viaje para volver a ser humana. Es una de las protagonistas principales de Kimetsu no Yaiba.
+Nezuko Kamado es la hermana menor de Tanjiro. Ella fue transformada en Demonio por Kibutsuji Muzan acompañando a Tanjiro en su viaje para volver a ser humana. Es una de las protagonistas principales de Kimetsu no Yaiba.
