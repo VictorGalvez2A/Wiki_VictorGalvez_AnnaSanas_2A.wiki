@@ -2,5 +2,11 @@
 | -------------  |
 | <img src="https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/e/e1/Tanjiro_anime.png/revision/latest?cb=20181128204204" width="300"> |
 | **Información Personal** |
-|**Especie** | Humano|
-|**Edad** | 13 (al inicio de la historia)<BR>15 (tras completar su entrenamiento con Sakonji)|
+|**Especie**  Humano|
+|**Edad**  13 (al inicio de la historia)<BR>15 (tras completar su entrenamiento con Sakonji)|
+|**Estatura** 1,65m|
+|**Peso** 65 kg|
+|**Color de cabello** Burdeos|
+|**Color de ojos** Rojos oscuros|
+|**Cumpleaños** 14 de Julio|
+|**Ocupación** Cazador de Demonios|
