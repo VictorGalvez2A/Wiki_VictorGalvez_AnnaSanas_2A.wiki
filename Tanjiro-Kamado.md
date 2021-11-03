@@ -10,3 +10,7 @@
 |**Color de ojos** Rojos oscuros|
 |**Cumpleaños** 14 de Julio|
 |**Ocupación** Cazador de Demonios|
+
+***
+
+Tanjiro Kamado es el protagonista principal de Kimetsu no Yaiba. Es un cazador de Demonios cuyo principal objetivo es encontrar al responsable de haber matado a su familia y convertido a su hermana Nezuko en un Demonio.
