@@ -1,16 +1,15 @@
 | Nezuko Kamado |
 | -------------  |
-| <img src="https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/e/e1/Tanjiro_anime.png/revision/latest?cb=20181128204204" width="300"> |
+| <img src="https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/4/4d/Nezuko_anime.png/revision/latest?cb=20200323234810" width="250"> |
 | **Información Personal** |
-|**Especie**  Humano|
-|**Edad**  13 (al inicio de la historia)<BR>15 (tras completar su entrenamiento con Sakonji)|
-|**Estatura** 1,65m|
-|**Peso** 65 kg|
-|**Color de cabello** Burdeos|
-|**Color de ojos** Rojos oscuros|
-|**Cumpleaños** 14 de Julio|
-|**Ocupación** Cazador de Demonios|
+|**Especie** Humano (al principio) <BR> Demonio (después de la transformación)|
+|**Edad**  12 (físicamente) <BR> 14 (cronológicamente)|
+|**Estatura** 1,53m|
+|**Peso** 45 kg|
+|**Color de cabello** Negro (Forma Humana) <BR> Negro con extensiones degradadas anaranjadas (Demonio)|
+|**Color de ojos** Violeta (Humana) <BR> Rosa (Demonio)|
+|**Cumpleaños** 28 de Diciembre|
 
 ***
 
-Tanjiro Kamado es el protagonista principal de Kimetsu no Yaiba. Es un cazador de Demonios cuyo principal objetivo es encontrar al responsable de haber matado a su familia y convertido a su hermana Nezuko en un Demonio.
+Nezuko Kamado es la hermana menor de Tanjiro. Ella fue transformada en Demonio por Muzan Kibutsuji acompañando a Tanjiro en su viaje para volver a ser humana. Es una de las protagonistas principales de Kimetsu no Yaiba.
