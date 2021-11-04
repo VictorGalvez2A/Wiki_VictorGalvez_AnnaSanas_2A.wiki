@@ -1,5 +1,5 @@
 | Nezuko Kamado |
-| ------------- |
+| :-------------: |
 | <img src="https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/4/4d/Nezuko_anime.png/revision/latest?cb=20200323234810" width="250"> |
 | **Información Personal** |
 |**Especie** Humano (al principio) <BR> Demonio (después de la transformación)|
